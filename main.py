@@ -7,7 +7,7 @@ and also prints it to stdout.
 
 import os
 
-SENTENCE = 'Our stand-up ran so long that by the end, the only thing still standing was the meeting itself — the rest of us had unionised with the chairs.'
+SENTENCE = "After 212 slides of 'quick sync', the intern asked when the meeting ends, and the manager said, 'It doesn't — it just becomes next week's meeting.'"
 
 MAX_CHARS = 200
 ENTRY_FILENAME = "entry.txt"

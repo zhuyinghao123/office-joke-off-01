@@ -10,6 +10,7 @@ import os
 SENTENCE = 'Our stand-up ran so long that by the end, the only thing still standing was the meeting itself — the rest of us had unionised with the chairs.'
 
 MAX_CHARS = 200
+ENTRY_FILENAME = "entry.txt"
 
 
 def validate(sentence: str) -> None:
@@ -23,7 +24,7 @@ def validate(sentence: str) -> None:
 def write_entry(sentence: str, out_dir: str) -> str:
     """Write the entry text and return the path written."""
     os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
+    path = os.path.join(out_dir, ENTRY_FILENAME)
     with open(path, "w", encoding="utf-8") as f:
         f.write(sentence)
     return path
